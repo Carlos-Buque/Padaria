@@ -1,0 +1,7 @@
+1;2026-05-27T23:14:02.882192;1;Pão Normal Branco;1;Moagem Central Lda;100;PENDENTE;
+1;2026-05-27T23:14:02.882192;1;Pão Normal Branco;1;Moagem Central Lda;100;APROVADO;
+1;2026-05-27T23:14:02.882192;1;Pão Normal Branco;1;Moagem Central Lda;100;ENTREGUE;
+1;2026-05-27T23:14:02.882192;1;Pão Normal Branco;1;Moagem Central Lda;100;CANCELADO;
+1;2026-05-27T23:14:02.882192;1;Pão Normal Branco;1;Moagem Central Lda;100;CANCELADO;
+1;2026-05-27T23:14:02.882192;1;Pão Normal Branco;1;Moagem Central Lda;100;APROVADO;
+1;2026-05-27T23:14:02.882192;1;Pão Normal Branco;1;Moagem Central Lda;100;APROVADO;

@@ -1,0 +1,5 @@
+# Formato: Farinha;Forma;massa;id;nome;quantidade;minimo;fornada
+BRANCA;Normal;0.1;1;Pão Normal Branco;350;50;1
+BRANCA;Forma;0.5;2;Pão de Forma Branco;120;20;1
+CASTANHA;Normal;0.2;3;Pão Integral Castanho;80;30;2
+CASTANHA;Forma;0.5;4;Pão de Forma Integral;45;20;2

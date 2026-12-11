@@ -1,0 +1,7 @@
+# id;tipo;paoId;qtd;desc;rev;valor;dataHora
+1;VENDA;1;10;Venda ao consumidor;false;120.00;2026-05-19T16:42:38.2197126
+2;ENTRADA;1;100;Sem descrição;false;1200.00;2026-05-19T16:43:23.6287309
+3;ENTRADA;1;100;Reposição via pedido #1;false;1200.00;2026-05-27T23:14:22.495642
+4;VENDA;1;100;Venda ao consumidor;false;1200.00;2026-05-27T23:17:42.233117
+5;VENDA;1;100;Venda ao consumidor;false;1200.00;2026-05-27T23:20:45.802708
+6;VENDA;4;25;Venda ao consumidor;false;437.50;2026-05-27T23:21:28.830571
