@@ -2,7 +2,7 @@ package Padaria.src;
 
 import javax.swing.*;
 
-import trabalho_Pratico.JanelaPrincipal;
+import Padaria.src.JanelaPrincipal;
 
 import java.awt.*;
 
